@@ -1,0 +1,54 @@
+{
+  "profile": {
+    "name": "Monica Giselle Sumual",
+    "role": "Frontend Developer / UI Designer",
+    "location": "Manado, Indonesia",
+    "email": "monica@example.com",
+    "phone": "+62 812 3456 7890",
+    "summary": "Saya seorang mahasiswa dan front-end developer yang menyukai desain minimalis, berpengalaman membuat aplikasi React, dan senang bekerja dalam tim."
+  },
+  "experiences": [
+    {
+      "id": 1,
+      "company": "Universitas Klabat",
+      "position": "Asisten Lab",
+      "period": "2024 - Sekarang",
+      "details": "Membantu mahasiswa praktikum, mengelola materi dan lab."
+    },
+    {
+      "id": 2,
+      "company": "FX Media (Intern)",
+      "position": "Frontend Intern",
+      "period": "2023",
+      "details": "Membantu pembuatan UI dan integrasi API untuk project kampus."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Asrama Crystal - Point System",
+      "description": "Sistem redeem point untuk penghuni asrama.",
+      "tech": ["React", "Tailwind", "JSON Server"],
+      "link": "#",
+      "image": "/assets/crystal-point.png"
+    },
+    {
+      "id": 2,
+      "title": "WashMaster - UI",
+      "description": "Desain antarmuka aplikasi cuci motor/mobil.",
+      "tech": ["Figma", "React"],
+      "link": "#",
+      "image": "/assets/washmaster.png"
+    }
+  ],
+  "skills": [
+    { "id": 1, "name": "React", "level": "Advanced" },
+    { "id": 2, "name": "Tailwind CSS", "level": "Advanced" },
+    { "id": 3, "name": "HTML/CSS", "level": "Advanced" },
+    { "id": 4, "name": "JavaScript", "level": "Intermediate" }
+  ],
+  "contact": {
+    "linkedin": "https://linkedin.com/in/username",
+    "github": "https://github.com/username"
+  }
+}
