@@ -1,0 +1,120 @@
+{
+  "profile": {
+    "name": "Monica Giselle Sumual",
+    "role": "Frontend Developer • UI Designer",
+    "location": "Manado, Indonesia",
+    "email": "s22310176@student.unklab.ac.id",
+    "phone": "+62 852 1104 3464",
+    "summary": "Guided by grace, fueled by faith.",
+    "image": "/assets/hero2-img.jpg"
+  },
+
+  "about": "I'm a Frontend Developer and UI Designer who focuses on creating modern websites using React, TailwindCSS, and minimalist design. I am currently studying and continuing to develop my skills in technology and interface design.",
+
+  "education": [
+    {
+      "school": "Universitas Klabat",
+      "major": "Computer Science - Informatics",
+      "year": "2023 - now",
+      "details": "Currently pursuing a degree at the Faculty of Computer Science with a focus on Frontend Development, UI/UX, and Artificial Intelligence."
+    },
+    {
+      "school": "SMA Negeri 9 Binsus Manado",
+      "major": "IPA",
+      "year": "2022 - 2023",
+      "details": "Graduated with good grades and actively participated in organizational and committee activities."
+    },
+    {
+      "school": "SMP Kristen Eben Haezer 1 Manado",
+      "year": "2019 - 2022",
+      "details": "Graduated with good grades and actively participated in organizational and committee activities."
+    },
+    {
+      "school": "SD Providensia Manado",
+      "year": "2011 - 2017",
+      "details": "Graduated with good grades and was active."
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Product Sentiment Analysis (VADER)",
+      "description": "The Expert System application uses VADER to analyze product review sentiment.",
+      "image": "/assets/proyek/ExpertSystemProject.png",
+      "link": "https://your-sentiment-app.com"
+    },
+    {
+      "name": "Breast Cancer Prediction",
+      "description": "AI system for predicting Breast Cancer Classification with CBAM.",
+      "image": "/assets/proyek/AIProject.jpg",
+      "link": "https://your-cancer-app.com"
+    },
+    {
+      "name": "Computer Science Student Association",
+      "description": "Part of the Filkom Senate/Student executive board organization as a member of parliament.",
+      "image": "/assets/proyek/CSSA.jpg",
+      "link": "https://your-cancer-app.com"
+    },
+    {
+      "name": "Faculty Day Committee, Faculty of Computer Science, 2025",
+      "description": "Entrusted as chair of the committee for the 2025 Faculty of Computer Science Day activities .",
+      "image": "/assets/proyek/FilkomDay.jpg",
+      "link": "https://your-cancer-app.com"
+    }
+  ],
+
+  "tools": [
+    {
+      "name": "React",
+      "icon": "/assets/tools/reactjs.png"
+    },
+    {
+      "name": "TailwindCSS",
+      "icon": "/assets/tools/tailwind.png"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "/assets/tools/js.png"
+    },
+    {
+      "name": "Figma",
+      "icon": "/assets/tools/figma.png"
+    },
+    {
+      "name": "Git",
+      "icon": "/assets/tools/github.png"
+    },
+    {
+      "name": "VS Code",
+      "icon": "/assets/tools/vscode.png"
+    },
+    {
+      "name": "Canva",
+      "icon": "/assets/tools/canva.png"
+    },
+    {
+      "name": "Bootstrap",
+      "icon": "/assets/tools/bootstrap.png"
+    }
+  ],
+  "footer": {
+    "title": "Portofolio",
+    "menus": [
+      { "name": "Homepage", "link": "#beranda" },
+      { "name": "About", "link": "#tentang" },
+      { "name": "Education", "link": "#education" },
+      { "name": "Experience", "link": "#proyek" },
+      { "name": "Tools", "link": "#tools" }
+    ],
+    "socials": [
+      { "icon": "ri-github-fill", "link": "https://github.com/yourusername" },
+      {
+        "icon": "ri-instagram-fill",
+        "link": "https://instagram.com/yourusername"
+      },
+      { "icon": "ri-reddit-fill", "link": "https://reddit.com" },
+      { "icon": "ri-youtube-fill", "link": "https://youtube.com" }
+    ],
+    "copyright": "Monica Sumual"
+  }
+}

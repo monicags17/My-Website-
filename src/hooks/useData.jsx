@@ -1,10 +1,5 @@
 import { useState, useEffect } from "react";
 
-/**
- * Custom hook untuk fetch data dari JSON Server
- * @param {string} endpoint - Endpoint yang akan di-fetch (contoh: 'profile', 'projects')
- * @returns {object} { data, loading, error, refetch }
- */
 const useData = (endpoint) => {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -14,19 +9,11 @@ const useData = (endpoint) => {
     try {
       setLoading(true);
       setError(null);
-
-      // Ganti dengan URL JSON Server Anda
-      // Default: http://localhost:3000
-      const response = await fetch(`http://localhost:3000/${endpoint}`);
-
-      if (!response.ok) {
-        throw new Error(`HTTP error! status: ${response.status}`);
-      }
-
-      const result = await response.json();
-      setData(result);
+      const res = await fetch(`/db.json`);
+      if (!res.ok) throw new Error("Failed to fetch data");
+      const json = await res.json();
+      setData(json[endpoint]);
     } catch (err) {
-      console.error(`Error fetching ${endpoint}:`, err);
       setError(err.message);
       setData(null);
     } finally {
@@ -35,17 +22,10 @@ const useData = (endpoint) => {
   };
 
   useEffect(() => {
-    if (endpoint) {
-      fetchData();
-    }
+    if (endpoint) fetchData();
   }, [endpoint]);
 
-  // Function to manually refetch data
-  const refetch = () => {
-    fetchData();
-  };
-
-  return { data, loading, error, refetch };
+  return { data, loading, error };
 };
 
 export default useData;
